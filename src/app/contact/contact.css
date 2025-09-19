@@ -1,0 +1,215 @@
+/* Container Styling */
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+h2 {
+  text-align: center;
+  font-size: 26px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  display: block;
+  color: #444;
+}
+
+/* Input & Textarea */
+.form-control {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.3s ease-in-out;
+  font-size: 15px;
+}
+
+/* Focus Effect */
+.form-control:focus {
+  border-color: #4A90E2;
+  outline: none;
+  box-shadow: 0 0 8px rgba(74, 144, 226, 0.3);
+}
+
+/* Error Messages */
+.alert {
+  background: #ffeaea;
+  color: #d9534f;
+  border: 1px solid #f5c2c7;
+  padding: 8px 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4A90E2, #007BFF);
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #007BFF, #0056b3);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 91, 187, 0.3);
+}
+
+/* Textarea */
+textarea.form-control {
+  resize: none;
+  min-height: 100px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 18px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  .btn {
+    font-size: 15px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin: 20px;
+    padding: 15px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+}
+/* Navbar Styling */
+.navbar {
+  background: linear-gradient(135deg, #007bff, #4a90e2);
+  padding: 12px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 999;
+}
+
+/* Brand Title */
+.navbar-brand {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff !important;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Nav Links */
+.navbar-nav .nav-link {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 16px;
+  color: #f8f9fa !important;
+  transition: all 0.3s ease-in-out;
+  border-radius: 6px;
+  margin-right: 8px;
+}
+
+/* Hover Effect */
+.navbar-nav .nav-link:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  color: #fff !important;
+}
+
+/* Active Route Link */
+.navbar-nav .active {
+  background: #fff !important;
+  color: #007bff !important;
+  border-radius: 6px;
+  font-weight: 600;
+  box-shadow: 0 4px 8px rgba(0, 123, 255, 0.2);
+}
+
+/* Fix Content Overlap (since navbar is fixed-top) */
+.content-container {
+  margin-top: 80px;
+  padding: 20px;
+}
+
+/* Responsive Fix */
+@media (max-width: 992px) {
+  .navbar-nav .nav-link {
+    margin: 6px 0;
+    text-align: center;
+  }
+}
+/* Form Group: Place label and input beside each other */
+.mb-3 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.mb-3 .form-label {
+  flex: 0 0 120px; /* Fixed width for labels */
+  margin-bottom: 0;
+}
+.form-label {
+  flex: 0 0 120px;   /* fixed label width */
+  margin: 0;
+  font-weight: 500;
+  color: #333;
+  font-size: 15px;
+  text-align: right;
+  padding-right: 12px;
+}
+
+/* Inputs and textarea uniform width */
+.form-control {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Focus effect */
+.form-control:focus {
+  border-color: #4A90E2;
+  box-shadow: 0 0 6px rgba(74, 144, 226, 0.3);
+  outline: none;
+}
+
+/* Taller textarea for message */
+textarea.form-control {
+  min-height: 120px;   /* better height */
+  resize: vertical;
+}
+
+
+
+
+/* Button full width under inputs */
+.btn {
+  margin-top: 20px;
+  width: 100%;
+}

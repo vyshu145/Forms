@@ -1,0 +1,88 @@
+<div class="container-form">
+  
+<div class="max-500 mx-auto">
+  <h2 class="mb-3">Template-driven Form</h2>
+  <form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+    <!-- Name -->
+    <div class="mb-3">
+      <label for="name">Name</label>
+      <input
+        type="text"
+        class="form-control"
+        id="name"
+        name="name"
+        [(ngModel)]="user.name"
+        required
+        minlength="3"
+        maxlength="20"
+        #name="ngModel"
+      />
+      <div *ngIf="name.invalid && name.touched" class="text-danger">
+        <small *ngIf="name.errors?.['required']">Name is required.</small>
+        <small *ngIf="name.errors?.['minlength']">Min length is 3.</small>
+        <small *ngIf="name.errors?.['maxlength']">Max length is 20.</small>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label for="email">Email</label>
+      <input
+        type="email"
+        class="form-control"
+        id="email"
+        name="email"
+        [(ngModel)]="user.email"
+        required
+        email
+        #email="ngModel"
+      />
+      <div *ngIf="email.invalid && email.touched" class="text-danger">
+        <small *ngIf="email.errors?.['required']">Email is required.</small>
+        <small *ngIf="email.errors?.['email']">Invalid Email.</small>
+      </div>
+    </div>
+
+    <!-- Mobile -->
+    <div class="mb-3">
+      <label for="mobile">Mobile</label>
+      <input
+        type="text"
+        class="form-control"
+        id="mobile"
+        name="mobile"
+        [(ngModel)]="user.mobile"
+        required
+        minlength="10"
+        maxlength="10"
+        #mobile="ngModel"
+      />
+      <div *ngIf="mobile.invalid && mobile.touched" class="text-danger">
+        <small *ngIf="mobile.errors?.['required']">Mobile is required.</small>
+        <small *ngIf="mobile.errors?.['minlength']">Min length is 10.</small>
+        <small *ngIf="mobile.errors?.['maxlength']">Max length is 10.</small>
+      </div>
+    </div>
+
+    <!-- Message -->
+    <div class="mb-3">
+      <label for="message">Message</label>
+      <textarea
+        class="form-control"
+        id="message"
+        name="message"
+        [(ngModel)]="user.message"
+        required
+        #message="ngModel"
+      ></textarea>
+      <div *ngIf="message.invalid && message.touched" class="text-danger">
+        <small>Message is required.</small>
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" [disabled]="userForm.invalid">
+      Submit
+    </button>
+  </form>
+</div>
+</div>
